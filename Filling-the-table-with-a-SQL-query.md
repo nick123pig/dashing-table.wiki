@@ -1,4 +1,4 @@
-Courtesy @jamesontriplett
+Courtesy [@jamesontriplett](https://github.com/jamesontriplett)
  
 ```ruby
 sql = "SELECT * FROM table ORDER BY date DESC LIMIT 15;"
